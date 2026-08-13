@@ -1,0 +1,35 @@
+const questions=[
+ {q:'主人带你来到狗公园，十几条陌生狗同时回头看你。你会：',a:['冲进狗群，挨个闻屁股，三分钟内认识所有狗','先找一条看起来友好的狗，和它建立小型联盟','独自在旁边巡视，等其他狗主动过来','躲在主人腿后面，假装自己只是一条围巾']},
+ {q:'一条陌生狗突然开始闻你的屁股，你会：',a:['大方让它闻，闻完大家就是朋友','转过去也闻它的，必须礼尚往来','迅速坐下，用屁股终止这场外交活动','回头瞪它：这个屁股目前不对外开放']},
+ {q:'主人出门上班前说：“宝宝乖乖在家，我很快回来。”你会：',a:['趴在门口等他，听见脚步声就立刻摇尾巴','先等十分钟，然后叼着主人的袜子睡觉','主人一走，我就开始享受完整的私人时间','目送主人离开，然后把他最喜欢的位置占了']},
+ {q:'主人在路边摸了另一条狗，回家后还带着它的味道。你会：',a:['疯狂贴近主人，用自己的味道把它覆盖掉','仔细闻主人五分钟，调查事情的完整经过','表面毫不在意，今晚睡觉时离他远一点','当场离开这个家，让他和外面的狗过吧']},
+ {q:'草地上出现了一坨来历不明的屎，而且闻起来似乎很有故事。你会：',a:['直接尝一口，狗生就是要勇于探索','先闻三圈，确认成分和新鲜程度再决定','很想尝，但看到主人后决定保持形象','绕着走，我虽然是狗，但我也有底线']},
+ {q:'主人解开牵引绳，对你说：“去玩吧。”远处刚好有一只猫飞快跑过。你会：',a:['什么主人？什么世界？我的眼里只剩下那只猫','追出去一段，听见主人叫我就回来','原地盯着猫，在脑子里模拟追捕过程','留在主人旁边，我怀疑那只猫是一个陷阱']},
+ {q:'客厅里出现了一台第一次见到的扫地机器人，它正在向你缓缓靠近。你会：',a:['立刻冲上去咬它，保卫这个家','跟在后面观察，找机会坐到它身上','保持两米距离，研究它的行动路线','跳到沙发上，等待人类处理这台入侵机器']},
+ {q:'半夜，你听见厨房垃圾桶里传出奇怪的声音。你会：',a:['独自前往调查，顺便看看有没有能吃的','先叫两声，如果没有回应再过去','把主人叫醒，让拥有双手的生物负责','缩进被子里，假装自己只是一只毛绒玩具']},
+ {q:'你发现每天晚上十点，主人都会给你一块小饼干。今天十点到了，他却忘了。你会：',a:['准时坐到零食柜前，用眼神提醒他履行合同','叼来零食袋放在他脚边，给他一次改正机会','自己想办法打开柜子，规则是死的，狗是活的','把家里所有能咬的东西排成一排，让他自己领悟']},
+ {q:'主人给你买了一张很贵的新狗床，但你发现包装它的纸箱更舒服。你会：',a:['睡狗床，不能浪费主人精心准备的东西','白天睡狗床，晚上偷偷睡纸箱','坚定选择纸箱，贵不代表适合本狗','把狗床拆了铺进纸箱，创造全新睡眠系统']},
+ {q:'主人正在吃饭，并且严肃地告诉你：“不可以上桌，也不可以讨吃的。”你会：',a:['趴在指定位置，等待他主动奖励我','坐在桌边，用最标准的姿势进行无声施压','假装路过，然后一点点靠近他的饭','制造声响吸引主人回头，再快速执行偷袭']},
+ {q:'主人准备带你出门，但要求你先穿上一件印着“小公主”的衣服。你是一条公狗。你会：',a:['配合穿上，出门才是最重要的','可以穿，但拒绝和其他狗进行眼神交流','满屋逃跑，只要抓不到我，衣服就穿不上','直接躺在地上变成一摊没有骨头的狗']}
+];
+const breeds={
+ '黏人-勇闯-服从':{name:'边境牧羊犬',emoji:'🐕‍🦺',tag:'热烈、聪明，而且随时准备上岗',title:'你是团队里的满电发动机',text:'你喜欢和重要的人并肩行动，对新鲜世界有旺盛好奇心，也擅长读懂规则。给你一个目标，你会先摇两下尾巴，然后漂亮完成。',advice:['及时回应你的热情，你会加倍奉还','给你清晰目标，也给你足够挑战','别让生活太无聊，你需要持续开机']},
+ '黏人-勇闯-反骨':{name:'金毛寻回犬',emoji:'🐕',tag:'全世界都是朋友，规则只是建议',title:'你是人群里的快乐制造机',text:'你亲近、勇敢、感染力十足。你愿意相信世界，也愿意主动撞进新故事里。偶尔把规则抛在脑后，通常不是故意，只是快乐来得太快。',advice:['多给你拥抱，也容忍偶尔的兴奋过载','用鼓励代替命令，你会表现得更好','带你去热闹的地方，快乐会成倍增长']},
+ '黏人-谨慎-服从':{name:'贵宾犬',emoji:'🐩',tag:'精致敏锐，懂分寸也懂你的心',title:'你是优雅的情绪观察家',text:'你在意关系，也会认真评估环境。你擅长捕捉细微情绪，愿意配合，却从不盲目。看似轻盈柔软，脑袋里其实一直在高速运转。',advice:['给你稳定而明确的反馈','尊重你的敏感，不要突然改变计划','夸奖要具体，你听得懂敷衍']},
+ '黏人-谨慎-反骨':{name:'萨摩耶',emoji:'🐕',tag:'笑容负责营业，主意牢牢握在自己手里',title:'你是甜美外表下的主见派',text:'你需要爱与陪伴，同时保留自己的节奏。你用友善化解尴尬，用温柔坚持立场。看起来什么都好说，其实每一步都有自己的判断。',advice:['陪伴可以很多，控制请少一点','用商量的语气，你更愿意合作','允许你安静观察后再做决定']},
+ '独立-勇闯-服从':{name:'杜宾犬',emoji:'🐕‍🦺',tag:'冷静果敢，把靠谱写进骨头里',title:'你是行动力极强的守护者',text:'你独立、自持，面对挑战不轻易后退。规则对你不是束缚，而是完成目标的路线图。你不总把情绪挂在脸上，但会用行动守住重要的人和事。',advice:['信任你的判断，别过度干预','把边界说清楚，你会可靠执行','记得偶尔邀请你放松警戒']},
+ '独立-勇闯-反骨':{name:'哈士奇',emoji:'🐺',tag:'自由灵魂，混乱世界的即兴艺术家',title:'你是无法预测的快乐变量',text:'你敢闯敢试，对“应该怎样”天然过敏。你有自己的逻辑、自己的节拍，还常常把意外变成现场喜剧。别人以为你在拆家，你认为自己在重构空间。',advice:['给你空间，也记得关好门','指令简短明确，长篇说教会自动屏蔽','接受你的脑回路，生活会有趣很多']},
+ '独立-谨慎-服从':{name:'柴犬',emoji:'🐕',tag:'边界清晰，靠谱且自带体面',title:'你是克制而坚定的秩序派',text:'你习惯先观察、再决定，不轻易交出信任。一旦认定规则与关系，就会稳定地守护。你不靠喧闹证明存在，沉默本身就是态度。',advice:['尊重你的私人距离','承诺要兑现，你很看重一致性','不要逼你热情，信任需要慢慢长出来']},
+ '独立-谨慎-反骨':{name:'松狮犬',emoji:'🦁',tag:'看起来像云，原则硬得像石头',title:'你是自成一派的安静王者',text:'你不急着融入，也不需要所有人理解。谨慎让你避开无谓消耗，反骨让你忠于内心。你把温柔藏得很深，只给真正走近的人看。',advice:['不要越界，你的边界感非常认真','给你选择权，比命令更有效','安静陪伴，就是很高级的示爱']}
+};
+const testRegistry={'1111':{id:'dog-personality',name:'狗狗性格测试',start:()=>startDogTest()}};
+let current=0,answers=[];
+const $=s=>document.querySelector(s);
+function startDogTest(){current=answers.length&&answers.length<12?answers.length:0;if(current===0)answers=[];$('#intro').hidden=true;$('#about').hidden=true;$('#result').hidden=true;$('#quiz').hidden=false;render();scrollTo({top:0,behavior:'smooth'})}
+function render(){const item=questions[current];$('#questionNumber').textContent=String(current+1).padStart(2,'0');$('#progressText').textContent=`问题 ${String(current+1).padStart(2,'0')} / 12`;$('#progressBar').style.width=`${(current+1)/12*100}%`;$('#questionText').textContent=item.q;$('#backBtn').style.visibility=current?'visible':'hidden';$('#answers').innerHTML=item.a.map((x,i)=>`<button class="answer ${answers[current]===i?'selected':''}" data-index="${i}"><b>${'ABCD'[i]}</b><span>${x}</span></button>`).join('');document.querySelectorAll('.answer').forEach(btn=>btn.onclick=()=>choose(+btn.dataset.index))}
+function choose(i){answers[current]=i;document.querySelectorAll('.answer').forEach((b,n)=>b.classList.toggle('selected',n===i));setTimeout(()=>{if(current<11){current++;render()}else showResult()},260)}
+function scoreDimension(start,labels){let left=0,right=0;for(let i=start;i<start+4;i++){const a=answers[i];if(a<2)left+=2-a;else right+=a-1}if(left===right){answers[start+3]<2?left++:right++}return{label:left>right?labels[0]:labels[1],left,right,pct:Math.round(left/(left+right)*100),ends:labels}}
+function showResult(){const d1=scoreDimension(0,['黏人','独立']),d2=scoreDimension(4,['勇闯','谨慎']),d3=scoreDimension(8,['服从','反骨']);const dims=[d1,d2,d3],breed=breeds[dims.map(d=>d.label).join('-')];$('#quiz').hidden=true;$('#result').hidden=false;$('#breedName').textContent=breed.name;$('#breedEmoji').textContent=breed.emoji;$('#breedTagline').textContent=breed.tag;$('#profileTitle').textContent=breed.title;$('#profileText').textContent=breed.text;$('#traitPills').innerHTML=dims.map(d=>`<span># ${d.label}型</span>`).join('');$('#adviceList').innerHTML=breed.advice.map(x=>`<li>${x}</li>`).join('');$('#dimensions').innerHTML=dims.map(d=>`<div class="dimension"><div class="dimension-top"><span>${d.ends[0]}</span><span>${d.ends[1]}</span></div><div class="dimension-score">${d.pct}% <small>${d.label}倾向</small></div><div class="dimension-track"><i style="width:${d.pct}%"></i></div><small>${d.left} : ${d.right}</small></div>`).join('');$('#shareBtn').onclick=()=>share(breed,dims);scrollTo({top:0,behavior:'smooth'})}
+async function share(breed,dims){const text=`我的隐藏犬种是「${breed.name}」：${dims.map(d=>d.label).join('、')}。你会变成什么狗？`;try{await navigator.clipboard.writeText(text);$('#shareBtn').textContent='✓ 已复制结果';setTimeout(()=>$('#shareBtn').textContent='⌁ 复制结果',1800)}catch{alert(text)}}
+function unlockTest(event){event.preventDefault();const input=$('#testPassword'),wrap=input.closest('.password-input-wrap'),message=$('#passwordMessage'),test=testRegistry[input.value.trim()];wrap.classList.remove('error');message.classList.remove('success');if(!test){message.textContent=input.value?'密码不正确，请向测试发布者确认。':'请先输入测试密码。';wrap.classList.add('error');input.focus();return}message.textContent=`已解锁：${test.name}`;message.classList.add('success');sessionStorage.setItem('activeTest',test.id);setTimeout(test.start,350)}
+$('#passwordForm').addEventListener('submit',unlockTest);$('#revealBtn').onclick=()=>{const input=$('#testPassword'),show=input.type==='password';input.type=show?'text':'password';$('#revealBtn').textContent=show?'隐藏':'显示';input.focus()};$('#testPassword').addEventListener('input',()=>{$('#passwordMessage').textContent='';$('.password-input-wrap').classList.remove('error')});$('#backBtn').onclick=()=>{if(current){current--;render()}};$('#closeBtn').onclick=()=>{if(confirm('要暂时退出测试吗？已答内容会保留。')){location.reload()}};$('#restartBtn').onclick=()=>{answers=[];current=0;startDogTest()};

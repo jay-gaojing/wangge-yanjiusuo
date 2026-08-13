@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f7f4ff" />
+  <title>汪格研究所｜测测你会变成什么狗</title>
+  <meta name="description" content="忘记自己是个人。回答 12 道脑洞题，解锁你的隐藏犬格。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&family=Noto+Sans+SC:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="password.css" />
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="返回首页"><span class="brand-mark">🐾</span><span>汪格研究所</span></a>
+    <a class="header-link" href="#about">关于测试</a>
+  </header>
+
+  <main id="top">
+    <section class="hero" id="intro">
+      <div class="orb orb-a"></div><div class="orb orb-b"></div><div class="orb orb-c"></div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> WOOF PERSONALITY LAB</p>
+        <h1>如果你真的<br>变成一只狗<span>，</span></h1>
+        <h2>你会是什么品种？</h2>
+        <p class="lead">忘记自己是个人。凭第一直觉完成 12 道题，<br>解锁藏在你身体里的那条狗。</p>
+        <div class="social-proof"><div class="avatars"><i>🐶</i><i>🐕</i><i>🦮</i></div><span>已有 <b>18,632</b> 位人类完成犬化</span></div>
+      </div>
+      <div class="hero-card">
+        <div class="dog-portrait" aria-hidden="true"><div class="ear left"></div><div class="ear right"></div><div class="face"><i class="eye e1"></i><i class="eye e2"></i><i class="nose"></i><i class="tongue"></i></div></div>
+        <p class="card-kicker">专属测试入口</p>
+        <h3>输入密码解锁测试</h3>
+        <p>每个密码，都通往一种不同的你</p>
+        <form class="password-form" id="passwordForm" novalidate>
+          <label class="sr-only" for="testPassword">测试密码</label>
+          <div class="password-input-wrap"><span aria-hidden="true">⌕</span><input id="testPassword" type="password" inputmode="numeric" autocomplete="off" maxlength="20" placeholder="请输入测试密码" aria-describedby="passwordMessage" /><button type="button" class="reveal-button" id="revealBtn">显示</button></div>
+          <p class="password-message" id="passwordMessage" aria-live="polite"></p>
+          <button class="primary-button" type="submit">解锁进入 <span>→</span></button>
+        </form>
+        <small>密码由测试发布者提供，请注意区分大小写</small>
+      </div>
+      <a class="scroll-cue" href="#about" aria-label="向下查看">⌄</a>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about-inner">
+        <div><p class="eyebrow"><span></span> BEFORE YOU BARK</p><h2>先把人类身份<br>寄存在门口</h2></div>
+        <div class="about-text"><p>你睁开眼睛，发现自己长出了四条腿。你不会说话了，但你突然可以闻懂尿液、听见零食袋打开的声音，并且开始觉得垃圾桶里似乎藏着宇宙的真理。</p><p>接下来的 12 道题，请彻底忘记自己是个人。</p><strong>现在，你就是一条狗。</strong></div>
+      </div>
+      <div class="trait-strip"><span>亲密关系</span><i>·</i><span>冒险本能</span><i>·</i><span>规则态度</span><i>·</i><span>隐藏犬种</span></div>
+    </section>
+
+    <section class="quiz-section" id="quiz" hidden>
+      <div class="quiz-shell">
+        <div class="quiz-topbar"><button class="icon-button" id="backBtn" aria-label="返回上一题">←</button><span id="progressText">问题 01 / 12</span><button class="icon-button close-button" id="closeBtn" aria-label="退出测试">×</button></div>
+        <div class="progress-track"><i id="progressBar"></i></div>
+        <div class="question-stage">
+          <div class="question-number" id="questionNumber">01</div>
+          <p class="scene-label">如果你是一条狗……</p>
+          <h2 id="questionText"></h2>
+          <div class="answers" id="answers"></div>
+          <p class="hint">别想太久，第一反应最像你。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="result-section" id="result" hidden>
+      <div class="confetti" aria-hidden="true"></div>
+      <div class="result-hero">
+        <div class="result-copy"><p class="eyebrow"><span></span> YOUR INNER DOG</p><p class="result-label">你的隐藏犬种是</p><h2 id="breedName"></h2><p class="result-tagline" id="breedTagline"></p><div class="trait-pills" id="traitPills"></div><div class="result-actions"><button class="primary-button" id="restartBtn">↻ 再测一次</button><button class="secondary-button" id="shareBtn">⌁ 复制结果</button></div></div>
+        <div class="result-visual"><div class="breed-emoji" id="breedEmoji"></div><div class="stamp">犬格<br>认证</div></div>
+      </div>
+      <div class="analysis-card"><div class="analysis-head"><div><p class="eyebrow"><span></span> PERSONALITY MAP</p><h3>你的犬格维度</h3></div><p>每一面都是真的你</p></div><div class="dimensions" id="dimensions"></div></div>
+      <div class="result-details"><article><span>01 / 你的犬设</span><h3 id="profileTitle"></h3><p id="profileText"></p></article><article class="advice-card"><span>02 / 人类饲养指南</span><h3>和你相处的正确方式</h3><ul id="adviceList"></ul></article></div>
+    </section>
+  </main>
+  <footer><a class="brand" href="#top"><span class="brand-mark">🐾</span><span>汪格研究所</span></a><p>认真地胡说八道，科学地认识自己。</p><span>© 2026 Woof Lab</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
